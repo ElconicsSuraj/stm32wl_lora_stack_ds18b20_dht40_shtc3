@@ -14,7 +14,7 @@
 #define LOW_POWER           		false
 
 
-#define devEUI_						{0xBF,0xFC,0x06,0x57,0xB4,0x57,0x91,0x79}
+#define devEUI_						{0x09,0x10,0x20,0x25,0x00,0x00,0x00,0x01}  //quarry 1
 
 
 // Configuration for ABP Activation Mode
@@ -24,7 +24,7 @@
 
 
 // Configuration for OTAA Activation Mode
-#define appKey_						FA,1B,FE,41,3A,D1,82,52,44,F5,7D,87,79,ED,E3,B5
+#define appKey_						77,7E,51,7D,74,60,E7,85,84,65,37,AA,C4,E5,42,E5
 #define appEUI_				    	{0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01}
 
 

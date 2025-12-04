@@ -198,9 +198,6 @@ void LoRaWAN_Init(void)
 
 	UTIL_TIMER_Create(&IWDGRefreshTimer, 25 * 1000, UTIL_TIMER_PERIODIC, OnIWDGRefreshTimerEvent, NULL);
 
-
-
-
 	UTIL_SEQ_RegTask((1 << CFG_SEQ_Task_LmHandlerProcess), UTIL_SEQ_RFU, LmHandlerProcess);
 	UTIL_SEQ_RegTask((1 << CFG_SEQ_Task_LoRaSendOnTxTimerOrButtonEvent), UTIL_SEQ_RFU, SendTxData);
 

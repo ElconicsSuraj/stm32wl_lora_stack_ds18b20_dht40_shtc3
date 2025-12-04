@@ -55,7 +55,7 @@ typedef struct sample_data_s
 	uint32_t epoch_time;
 	uint32_t sample_number;
 
-	int16_t temperature;
+	uint16_t temperature;
 	uint8_t humidity;
 	uint8_t reserved[21];
 }sample_data_t;

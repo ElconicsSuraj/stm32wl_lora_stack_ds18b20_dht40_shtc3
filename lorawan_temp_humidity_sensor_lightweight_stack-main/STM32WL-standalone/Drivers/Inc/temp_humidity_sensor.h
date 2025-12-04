@@ -16,9 +16,9 @@
 
 
 
-#define USE_ONBOARD_SHTC3_SENSOR									1
+#define USE_ONBOARD_SHTC3_SENSOR									0
 #define USE_DS18B20_PROBE_SENSOR									0
-#define USE_SHT40_PROBE_SENSOR										0
+#define USE_SHT40_PROBE_SENSOR										1
 
 
 #define ONBOARD_SHTC3_SENSOR_CHIP_ADDRESS							0xE0
@@ -38,6 +38,8 @@ extern char flash_storage_buffer[32];
 
 
 
+void read_humidity_and_temperature(int16_t *temp, uint8_t *humidity);
+
 void set_pin_input(GPIO_TypeDef *GPIOx, uint16_t GPIO_Pin);
 void set_pin_output(GPIO_TypeDef *GPIOx, uint16_t GPIO_Pin);
 void delay_us(uint32_t time);
@@ -49,7 +51,7 @@ void ds18b20_write(uint8_t data);
 
 
 
-void read_humidity_and_temperature(int16_t *temp, uint8_t *humidity);
+
 
 
 

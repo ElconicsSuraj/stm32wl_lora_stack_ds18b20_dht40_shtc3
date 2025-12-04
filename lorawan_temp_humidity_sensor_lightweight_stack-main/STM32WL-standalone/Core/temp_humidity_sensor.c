@@ -201,8 +201,6 @@ void read_humidity_and_temperature(int16_t *temp, uint8_t *hum)
 			  temp_value = hum_rx_data[4] | (hum_rx_data[3] << 8);
 			  humidity = ((float)(100 * temp_value) / 65535);
 			  *hum =  (uint16_t)floor(humidity);
-
-
 		  }
 	  	}
 	}
@@ -222,61 +220,6 @@ void read_humidity_and_temperature(int16_t *temp, uint8_t *hum)
 	HAL_I2C_DeInit(&hi2c1);
 	HAL_Delay(100);
 
-//	uint16_t temp_value = 0;
-//	int counter = 0;
-//
-//	MX_I2C1_Init();
-//	HAL_Delay(100);
-//
-//	hum_tx_data[0] = 0x35;
-//	hum_tx_data[1] = 0x17;
-//
-//	valid_temperature = HAL_I2C_Master_Transmit(&hi2c1, ONBOARD_SHTC3_SENSOR_CHIP_ADDRESS, hum_tx_data, 2, 1000);
-//	HAL_Delay(100);
-//
-//	if (HAL_OK == valid_temperature)
-//	{
-//	  hum_tx_data[0] = 0x64;
-//	  hum_tx_data[1] = 0x58;
-//
-//	  valid_temperature = HAL_I2C_Master_Transmit(&hi2c1, ONBOARD_SHTC3_SENSOR_CHIP_ADDRESS, hum_tx_data, 2, 1000);
-//	  HAL_Delay(100);
-//
-//	  if (HAL_OK == valid_temperature)
-//	  {
-//		  valid_temperature = HAL_I2C_Master_Receive(&hi2c1, ONBOARD_SHTC3_SENSOR_CHIP_ADDRESS, hum_rx_data, 6, 2000);
-//
-//		  if (HAL_OK == valid_temperature)
-//		  {
-//			  temp_value = hum_rx_data[1] | (hum_rx_data[0] << 8);
-//			  temperature = ((float)(175 * temp_value) / (float)65536) - (float)45.00;
-//			  temperature *= 10.0;
-//			  *temp = 37.5;   //(int16_t)floor(temperature);
-//
-//			  temp_value = hum_rx_data[4] | (hum_rx_data[3] << 8);
-//			  humidity = ((float)(100 * temp_value) / 65535);
-//			  *hum =   80; //(uint16_t)floor(humidity);
-//
-//
-//		  }
-//	  	}
-//	}
-//
-//
-//    if (HAL_OK != valid_temperature)
-//    {
-//    	*temp = 1000;
-//    	*hum = 0;
-//    }
-//
-//	hum_tx_data[0] = 0xB0;
-//	hum_tx_data[1] = 0x98;
-//
-//	HAL_I2C_Master_Transmit(&hi2c1, ONBOARD_SHTC3_SENSOR_CHIP_ADDRESS, hum_tx_data, 2, 1000);
-//	HAL_Delay(100);
-//
-//	HAL_I2C_DeInit(&hi2c1);
-//	HAL_Delay(100);
 
 #endif
 

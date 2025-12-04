@@ -85,10 +85,7 @@ int main(void)
 			"device_config.battery_counter: %d\r\n",
 			device_config.new_program, device_config.sample_interval, device_config.upload_interval,
 			device_config.write_counter, device_config.read_counter, device_config.battery_counter);
-
-
-	    send_data_over_uart(debug_buffer);
-
+            send_data_over_uart(debug_buffer);
 	MX_GPIO_Init();
 	SystemApp_Init();
 

@@ -163,7 +163,6 @@ void run_application_logic(void)
 	next_action.periodic_message_flag = 1;
 
 	read_humidity_and_temperature(&write_sensor_data.temperature, &write_sensor_data.humidity);
-
 	write_sensor_data.epoch_time = SysTimeGet().Seconds;
 
 	uint8_t res = store_sample(&write_sensor_data);

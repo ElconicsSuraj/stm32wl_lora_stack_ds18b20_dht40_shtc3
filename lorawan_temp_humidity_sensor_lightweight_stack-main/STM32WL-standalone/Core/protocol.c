@@ -39,12 +39,11 @@ void create_periodic_message_packet(uint8_t *buf)
 	buf[8] = read_sensor_data.sample_number & 0xFF;
 
 
-	buf[9] =   (read_sensor_data.temperature & 0xFF00) >> 8;
-	buf[10] =  read_sensor_data.temperature & 0x00FF;
-	buf[11] =  read_sensor_data.humidity;
+	buf[9] = (read_sensor_data.temperature & 0xFF00) >> 8;
+	buf[10] = read_sensor_data.temperature & 0x00FF;
+	buf[11] = read_sensor_data.humidity;
 
 	buf[12] = get_battery_percentage();
-
 }
 
 
